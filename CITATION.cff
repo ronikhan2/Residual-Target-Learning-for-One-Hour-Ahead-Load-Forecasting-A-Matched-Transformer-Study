@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Residual-Target Learning for One-Hour-Ahead Load Forecasting: A Matched Transformer Study"
+authors:
+  - family-names: "<FAMILY NAME>"
+    given-names: "<GIVEN NAME>"
+type: software
+repository-code: "<GITHUB URL>"
+doi: "<ZENODO DOI>"
